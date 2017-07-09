@@ -225,7 +225,7 @@ Create a project and add a user to it as a Lead.
   label: ''
 }
 
-```### <a name="25">kanban.task.move</a>
+### <a name="25">kanban.task.move</a>
 ```yaml
 {
   TaskUuid: ''
@@ -233,7 +233,7 @@ Create a project and add a user to it as a Lead.
   priority: [0-9]+
 }
 
-```### <a name="26">kanban.task.update</a>
+### <a name="26">kanban.task.update</a>
 ```yaml
 {
   uuid: ''
@@ -241,5 +241,28 @@ Create a project and add a user to it as a Lead.
   description: ''
   ancestorId: ''
   type: ''
+}
+```
+
+#### users 
+- [kanban.user.create](#27)
+- [kanban.user.update](#28)
+
+### <a name="26">kanban.user.create</a>
+```yaml
+{
+  email: 'some@email.fr'
+  firstname: ''
+  lastname: ''
+}
+```
+
+### <a name="26">kanban.user.update</a>
+```yaml
+{
+  email: 'some@email.fr'
+  firstname: ''
+  lastname: ''
+  nickname: ''
 }
 ```
