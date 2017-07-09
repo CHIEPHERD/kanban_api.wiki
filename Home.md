@@ -77,21 +77,30 @@ Create a project and add a user to it as a Lead.
   message: 'some message'
 }
 ```
- [kanban.project_assignment.create](#5)
-- [kanban.project_assignment.update](#6)
-- [kanban.project_assignment.deletes](#7)
 
-### <a name="1">kanban.project.create</a>
-Create a project and add a user to it as a Lead.
+### <a name="5">kanban.project_assignment.create</a>
 ```yaml
 {
-  uuid: ''
-  name: 'Chiepherd'
-  label: 'project'
+  projectUuid: ''
+  email: ''
 }
 ```
 
-### <a name="1">kanban.project.create</a>
+### <a name="6">kanban.project_assignment.update</a>
+```yaml
+{
+  uuid: ''
+  projectUuid: ''
+}
+```
+
+### <a name="7">kanban.project_assignment.delete</a>
+```yaml
+{
+  uuid: ''
+}
+```
+### <a name="8">kanban.project.create</a>
 Create a project and add a user to it as a Lead.
 ```yaml
 {
@@ -100,147 +109,137 @@ Create a project and add a user to it as a Lead.
   label: 'project'
 }
 ```
-### <a name="1">kanban.project.create</a>
-Create a project and add a user to it as a Lead.
+### <a name="9">kanban.project.update</a>
 ```yaml
 {
   uuid: ''
   name: 'Chiepherd'
+}
+```
+
+### <a name="10">kanban.project.states</a>
+```yaml
+{
+  projectUuid: ''
+}
+```
+### <a name="11">kanban.project.sprint</a>
+```nothing yet
+```
+#### Sprints
+### <a name="12">kanban.sprint.create</a>
+```yaml
+{
+  projectUuid: ''
+  tasks: ['uuid1', 'uuid2',...]
+}
+```
+### <a name="13">kanban.sprint.done</a>
+```yaml
+{
+  uuid: ''
+}
+```
+
+#### States
+
+### <a name="15">kanban.state.create</a>
+```yaml
+{
+  projectUuid: ''
+  level: [0-9]+
+  name: 'Chiepherd'
+}
+```
+
+### <a name="16">kanban.state.update</a>
+```yaml
+{
+  uuid: ''
+  name: 'Chiepherd'
+}
+```
+### <a name="17">kanban.state.move</a>
+```yaml
+{
+  uuid: ''
+  level: [0-9]+
+  name: 'name of state'
   label: 'project'
 }
 ```
-### <a name="1">kanban.project.create</a>
-Create a project and add a user to it as a Lead.
+### <a name="18">kanban.state.delete</a>
 ```yaml
 {
   uuid: ''
-  name: 'Chiepherd'
-  label: 'project'
 }
 ```
-### <a name="1">kanban.project.create</a>
-Create a project and add a user to it as a Lead.
+### <a name="19">kanban.state.tasks</a>
 ```yaml
 {
   uuid: ''
-  name: 'Chiepherd'
-  label: 'project'
+  stateUuid: ''
 }
 ```
-### <a name="1">kanban.project.create</a>
-Create a project and add a user to it as a Lead.
+
+#### task_assignments
+### <a name="20">kanban.task_assignment.create</a>
 ```yaml
 {
-  uuid: ''
-  name: 'Chiepherd'
-  label: 'project'
+  taskUuid: ''
+  email: 'some@email.fr'
 }
 ```
-### <a name="1">kanban.project.create</a>
-Create a project and add a user to it as a Lead.
+### <a name="21">kanban.task_assignment.delete</a>
 ```yaml
 {
-  uuid: ''
-  name: 'Chiepherd'
-  label: 'project'
+  taskUuid: ''
+  email: 'some@email.fr'
 }
 ```
-### <a name="1">kanban.project.create</a>
-Create a project and add a user to it as a Lead.
+
+#### tasks
+### <a name="22">kanban.task.changes_points</a>
 ```yaml
 {
   uuid: ''
-  name: 'Chiepherd'
-  label: 'project'
+  points: [0-9]+
 }
 ```
-### <a name="1">kanban.project.create</a>
-Create a project and add a user to it as a Lead.
+
+### <a name="23">kanban.task.comments</a>
 ```yaml
 {
-  uuid: ''
-  name: 'Chiepherd'
-  label: 'project'
+  TaskUuid: ''
 }
 ```
-### <a name="1">kanban.project.create</a>
-Create a project and add a user to it as a Lead.
+
+### <a name="24">kanban.task.create</a>
 ```yaml
 {
+  ancestorUuid: ''
+  projectUuid: ''
   uuid: ''
-  name: 'Chiepherd'
-  label: 'project'
+  title: ''
+  description: ''
+  label: ''
 }
-```
-### <a name="1">kanban.project.create</a>
-Create a project and add a user to it as a Lead.
+
+```### <a name="25">kanban.task.move</a>
 ```yaml
 {
-  uuid: ''
-  name: 'Chiepherd'
-  label: 'project'
+  TaskUuid: ''
+  stateUuid: ''
+  priority: [0-9]+
 }
-```
-### <a name="1">kanban.project.create</a>
-Create a project and add a user to it as a Lead.
+
+```### <a name="26">kanban.task.update</a>
 ```yaml
 {
   uuid: ''
-  name: 'Chiepherd'
-  label: 'project'
-}
-```
-### <a name="1">kanban.project.create</a>
-Create a project and add a user to it as a Lead.
-```yaml
-{
-  uuid: ''
-  name: 'Chiepherd'
-  label: 'project'
-}
-```
-### <a name="1">kanban.project.create</a>
-Create a project and add a user to it as a Lead.
-```yaml
-{
-  uuid: ''
-  name: 'Chiepherd'
-  label: 'project'
-}
-```
-### <a name="1">kanban.project.create</a>
-Create a project and add a user to it as a Lead.
-```yaml
-{
-  uuid: ''
-  name: 'Chiepherd'
-  label: 'project'
-}
-```
-### <a name="1">kanban.project.create</a>
-Create a project and add a user to it as a Lead.
-```yaml
-{
-  uuid: ''
-  name: 'Chiepherd'
-  label: 'project'
-}
-```
-### <a name="1">kanban.project.create</a>
-Create a project and add a user to it as a Lead.
-```yaml
-{
-  uuid: ''
-  name: 'Chiepherd'
-  label: 'project'
-}
-```
-### <a name="1">kanban.project.create</a>
-Create a project and add a user to it as a Lead.
-```yaml
-{
-  uuid: ''
-  name: 'Chiepherd'
-  label: 'project'
+  title: ''
+  description: ''
+  ancestorId: ''
+  type: ''
 }
 ```
