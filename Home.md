@@ -1,60 +1,246 @@
+
 # Routing Keys
 
 ## overview
 
 #### Comments
 - [kanban.comment.create](#1)
-- [kanban.comment.show](#3)
-- [kanban.comment.delete](#2)
+- [kanban.comment.show](#2)
+- [kanban.comment.delete](#3)
 - [kanban.comment.update](#4)
 
 #### Project_assignments
-- [kanban.project_assignment.create](#1)
-- [kanban.project_assignment.update](#2)
-- [kanban.project_assignment.deletes](#3)
+- [kanban.project_assignment.create](#5)
+- [kanban.project_assignment.update](#6)
+- [kanban.project_assignment.deletes](#7)
 
 #### Projects
-- [kanban.project.create](#1)
-- [kanban.project.update](#2)
-- [kanban.project.states](#3)
-- [kanban.project.sprint](#4)
+- [kanban.project.create](#8)
+- [kanban.project.update](#9)
+- [kanban.project.states](#10)
+- [kanban.project.sprint](#11)
 
 #### Sprints
-- [kanban.sprint.create](#1)
-- [kanban.sprint.done](#2)
-- [kanban.sprint.tasks](#4)
+- [kanban.sprint.create](#12)
+- [kanban.sprint.done](#13)
+- [kanban.sprint.tasks](#14)
 
 #### States
-- [kanban.state.create](#1)
-- [kanban.state.update](#2)
-- [kanban.state.move](#3)
-- [kanban.state.delete](#4)
-- [kanban.state.tasks](#3)
+- [kanban.state.create](#15)
+- [kanban.state.update](#16)
+- [kanban.state.move](#17)
+- [kanban.state.delete](#18)
+- [kanban.state.tasks](#19)
 
 #### task_assignments
-- [kanban.task_assignment.create](#1)
-- [kanban.task_assignment.delete](#2)
+- [kanban.task_assignment.create](#20)
+- [kanban.task_assignment.delete](#21)
 
 #### tasks
-- [kanban.task.changes_points](#1)
-- [kanban.task.comments](#2)
-- [kanban.task.create](#3)
-- [kanban.task.move](#4)
-- [kanban.task.update](#4)
+- [kanban.task.changes_points](#22)
+- [kanban.task.comments](#23)
+- [kanban.task.create](#24)
+- [kanban.task.move](#25)
+- [kanban.task.update](#26)
 
 #### users 
-- [kanban.users.create](#1)
-- [kanban.users.update](#2)
+- [kanban.users.create](#27)
+- [kanban.users.update](#28)
 
 ## Doc
-### <a name="1">chiepherd.project.create</a>
+
+### <a name="1">kanban.comment.create</a>
+```yaml
+{
+  taskUuid: ''
+  email: 'some@email.fr'
+  message: 'project'
+}
+```
+### <a name="2">kanban.comment.show</a>
+```yaml
+{
+  uuid: ''
+}
+```
+### <a name="3">kanban.comment.delete</a>
+```yaml
+{
+  uuid: ''
+}
+```
+### <a name="1">kanban.comment.update</a>
 Create a project and add a user to it as a Lead.
 ```yaml
 {
+  uuid: ''
+  message: 'some message'
+}
+```
+ [kanban.project_assignment.create](#5)
+- [kanban.project_assignment.update](#6)
+- [kanban.project_assignment.deletes](#7)
+
+### <a name="1">kanban.project.create</a>
+Create a project and add a user to it as a Lead.
+```yaml
+{
+  uuid: ''
   name: 'Chiepherd'
   label: 'project'
-  description: '...description...'
-  email: 'email@test.fr'
 }
 ```
 
+### <a name="1">kanban.project.create</a>
+Create a project and add a user to it as a Lead.
+```yaml
+{
+  uuid: ''
+  name: 'Chiepherd'
+  label: 'project'
+}
+```
+### <a name="1">kanban.project.create</a>
+Create a project and add a user to it as a Lead.
+```yaml
+{
+  uuid: ''
+  name: 'Chiepherd'
+  label: 'project'
+}
+```
+### <a name="1">kanban.project.create</a>
+Create a project and add a user to it as a Lead.
+```yaml
+{
+  uuid: ''
+  name: 'Chiepherd'
+  label: 'project'
+}
+```
+### <a name="1">kanban.project.create</a>
+Create a project and add a user to it as a Lead.
+```yaml
+{
+  uuid: ''
+  name: 'Chiepherd'
+  label: 'project'
+}
+```
+### <a name="1">kanban.project.create</a>
+Create a project and add a user to it as a Lead.
+```yaml
+{
+  uuid: ''
+  name: 'Chiepherd'
+  label: 'project'
+}
+```
+### <a name="1">kanban.project.create</a>
+Create a project and add a user to it as a Lead.
+```yaml
+{
+  uuid: ''
+  name: 'Chiepherd'
+  label: 'project'
+}
+```
+### <a name="1">kanban.project.create</a>
+Create a project and add a user to it as a Lead.
+```yaml
+{
+  uuid: ''
+  name: 'Chiepherd'
+  label: 'project'
+}
+```
+### <a name="1">kanban.project.create</a>
+Create a project and add a user to it as a Lead.
+```yaml
+{
+  uuid: ''
+  name: 'Chiepherd'
+  label: 'project'
+}
+```
+### <a name="1">kanban.project.create</a>
+Create a project and add a user to it as a Lead.
+```yaml
+{
+  uuid: ''
+  name: 'Chiepherd'
+  label: 'project'
+}
+```
+### <a name="1">kanban.project.create</a>
+Create a project and add a user to it as a Lead.
+```yaml
+{
+  uuid: ''
+  name: 'Chiepherd'
+  label: 'project'
+}
+```
+### <a name="1">kanban.project.create</a>
+Create a project and add a user to it as a Lead.
+```yaml
+{
+  uuid: ''
+  name: 'Chiepherd'
+  label: 'project'
+}
+```
+### <a name="1">kanban.project.create</a>
+Create a project and add a user to it as a Lead.
+```yaml
+{
+  uuid: ''
+  name: 'Chiepherd'
+  label: 'project'
+}
+```
+### <a name="1">kanban.project.create</a>
+Create a project and add a user to it as a Lead.
+```yaml
+{
+  uuid: ''
+  name: 'Chiepherd'
+  label: 'project'
+}
+```
+### <a name="1">kanban.project.create</a>
+Create a project and add a user to it as a Lead.
+```yaml
+{
+  uuid: ''
+  name: 'Chiepherd'
+  label: 'project'
+}
+```
+### <a name="1">kanban.project.create</a>
+Create a project and add a user to it as a Lead.
+```yaml
+{
+  uuid: ''
+  name: 'Chiepherd'
+  label: 'project'
+}
+```
+### <a name="1">kanban.project.create</a>
+Create a project and add a user to it as a Lead.
+```yaml
+{
+  uuid: ''
+  name: 'Chiepherd'
+  label: 'project'
+}
+```
+### <a name="1">kanban.project.create</a>
+Create a project and add a user to it as a Lead.
+```yaml
+{
+  uuid: ''
+  name: 'Chiepherd'
+  label: 'project'
+}
+```
