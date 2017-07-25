@@ -10,13 +10,13 @@
 - [kanban.comment.update](#4)
 
 #### Project_assignments
-- [kanban.project_assignment.create](#5)
-- [kanban.project_assignment.update](#6)
-- [kanban.project_assignment.deletes](#7)
+- [kanban.project_assignment.create.reply](#5)
+- [kanban.project_assignment.update.reply](#6)
+- [kanban.project_assignment.delete.reply](#7)
 
 #### Projects
-- [kanban.project.create](#8)
-- [kanban.project.update](#9)
+- [kanban.project.create.reply](#8)
+- [kanban.project.update.reply](#9)
 - [kanban.project.states](#10)
 - [kanban.project.sprint](#11)
 
@@ -82,7 +82,7 @@ Create a project and add a user to it as a Lead.
 ```
 
 ### <a name="5">kanban.project_assignment.create</a>
-Assign an user on a project through the kanban
+Answer the assignement of an user on a project through the kanban
 ```yaml
 {
   projectUuid: ''
@@ -91,7 +91,7 @@ Assign an user on a project through the kanban
 ```
 
 ### <a name="6">kanban.project_assignment.update</a>
-Update the assignement of an user in a project through the kanban
+Answer the update of the user's assignement on a project through the kanban
 ```yaml
 {
   uuid: ''
@@ -99,15 +99,15 @@ Update the assignement of an user in a project through the kanban
 }
 ```
 
-### <a name="7">kanban.project_assignment.delete</a>
-Delete the assignement of an user in a project through the kanban
+### <a name="7">kanban.project_assignment.delete.reply</a>
+answer the deletion of the user's assignement on a project through the kanban
 ```yaml
 {
   uuid: ''
 }
 ```
-### <a name="8">kanban.project.create</a>
-Create a project and add a user to it as a Lead.
+### <a name="8">kanban.project.create.reply</a>
+Answer the creation of a project and add a user as the Lead.
 ```yaml
 {
   uuid: ''
@@ -115,7 +115,7 @@ Create a project and add a user to it as a Lead.
   label: 'project'
 }
 ```
-### <a name="9">kanban.project.update</a>
+### <a name="9">kanban.project.update.reply</a>
 Update a project through the kanban
 ```yaml
 {
@@ -125,14 +125,14 @@ Update a project through the kanban
 ```
 
 ### <a name="10">kanban.project.states</a>
-get states of the kanban's project
+Get states of the kanban's project
 ```yaml
 {
   projectUuid: ''
 }
 ```
 ### <a name="11">kanban.project.sprint</a>
-get the sprints of the project
+Get the sprints of the project
 ```
 {
   projectUuid: ''
