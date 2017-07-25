@@ -6,12 +6,12 @@
 
 # Vagrant instructions
 ```shell
-- vagrant up
-- vagrant ssh
-- cd /vagrant
-- redis-server &
-- npm install
-- npm start
+$ vagrant up
+$ vagrant ssh
+$ cd /vagrant
+$ redis-server &
+$ npm install
+$ npm start
 ```
 
 # Routing Keys
