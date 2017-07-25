@@ -203,16 +203,16 @@ Get all the task of a state
 ```
 
 #### task_assignments
-### <a name="20">kanban.task_assignment.create</a>
-Assign an user to a task through his email
+### <a name="20">kanban.task_assignment.create.reply</a>
+Answer the assign on an user to a task through his email
 ```yaml
 {
   taskUuid: ''
   email: 'some@email.fr'
 }
 ```
-### <a name="21">kanban.task_assignment.delete</a>
-Delete the assignement of an user to a task
+### <a name="21">kanban.task_assignment.delete.reply</a>
+Answer the delete of the user's assignement to a task
 ```yaml
 {
   taskUuid: ''
