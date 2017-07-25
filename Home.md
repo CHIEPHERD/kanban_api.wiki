@@ -39,9 +39,10 @@
 #### tasks
 - [kanban.task.changes_points](#22)
 - [kanban.task.comments](#23)
-- [kanban.task.create](#24)
+- [kanban.task.create.reply](#24)
+- [kanban.task.delete.reply](#29)
 - [kanban.task.move](#25)
-- [kanban.task.update](#26)
+- [kanban.task.update.reply](#26)
 
 #### users 
 - [kanban.users.create.reply](#27)
@@ -237,7 +238,7 @@ Comment a task
 }
 ```
 
-### <a name="24">kanban.task.create</a>
+### <a name="24">kanban.task.create.reply</a>
 Create a task
 ```yaml
 {
@@ -258,8 +259,8 @@ Move a task of the kanban
   priority: [0-9]+
 }
 
-### <a name="26">kanban.task.update</a>
-Update a task of the kanban
+### <a name="26">kanban.task.update.reply</a>
+Answer of pdate a task of the kanban
 ```yaml
 {
   uuid: ''
@@ -269,7 +270,17 @@ Update a task of the kanban
   type: ''
 }
 ```
-
+### <a name="29">kanban.task.delete.reply</a>
+Answer the delete of a task of the kanban
+```yaml
+{
+  uuid: ''
+  title: ''
+  description: ''
+  ancestorId: ''
+  type: ''
+}
+```
 #### users 
 ### <a name="27">kanban.user.create.reply</a>
 Answer the creation from chiepherd api
