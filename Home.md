@@ -1,3 +1,18 @@
+# System
+- Ip: 192.168.56.105
+- Database name: cp_kanban
+- Port: 3000
+- Lang: NodeJS
+
+# Vagrant instructions
+```shell
+- vagrant up
+- vagrant ssh
+- cd /vagrant
+- redis-server &
+- npm install
+- npm start
+```
 
 # Routing Keys
 
