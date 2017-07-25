@@ -44,12 +44,13 @@
 - [kanban.task.update](#26)
 
 #### users 
-- [kanban.users.create](#27)
-- [kanban.users.update](#28)
+- [kanban.users.create.reply](#27)
+- [kanban.users.update.reply](#28)
 
 ## Doc
 
 ### <a name="1">kanban.comment.create</a>
+Comment a task in the kanban
 ```yaml
 {
   taskUuid: ''
@@ -58,12 +59,14 @@
 }
 ```
 ### <a name="2">kanban.comment.show</a>
+View the selected comment
 ```yaml
 {
   uuid: ''
 }
 ```
 ### <a name="3">kanban.comment.delete</a>
+Delete the selected comment
 ```yaml
 {
   uuid: ''
@@ -79,6 +82,7 @@ Create a project and add a user to it as a Lead.
 ```
 
 ### <a name="5">kanban.project_assignment.create</a>
+Assign an user on a project through the kanban
 ```yaml
 {
   projectUuid: ''
@@ -87,6 +91,7 @@ Create a project and add a user to it as a Lead.
 ```
 
 ### <a name="6">kanban.project_assignment.update</a>
+Update the assignement of an user in a project through the kanban
 ```yaml
 {
   uuid: ''
@@ -95,6 +100,7 @@ Create a project and add a user to it as a Lead.
 ```
 
 ### <a name="7">kanban.project_assignment.delete</a>
+Delete the assignement of an user in a project through the kanban
 ```yaml
 {
   uuid: ''
@@ -110,6 +116,7 @@ Create a project and add a user to it as a Lead.
 }
 ```
 ### <a name="9">kanban.project.update</a>
+Update a project through the kanban
 ```yaml
 {
   uuid: ''
@@ -118,16 +125,22 @@ Create a project and add a user to it as a Lead.
 ```
 
 ### <a name="10">kanban.project.states</a>
+get states of the kanban's project
 ```yaml
 {
   projectUuid: ''
 }
 ```
 ### <a name="11">kanban.project.sprint</a>
-```nothing yet
+get the sprints of the project
+```
+{
+  projectUuid: ''
+}
 ```
 #### Sprints
 ### <a name="12">kanban.sprint.create</a>
+Create a new sprint with all these tasks
 ```yaml
 {
   projectUuid: ''
@@ -135,6 +148,7 @@ Create a project and add a user to it as a Lead.
 }
 ```
 ### <a name="13">kanban.sprint.done</a>
+Close a sprint
 ```yaml
 {
   uuid: ''
@@ -144,6 +158,7 @@ Create a project and add a user to it as a Lead.
 #### States
 
 ### <a name="15">kanban.state.create</a>
+Create a new state in the kanban
 ```yaml
 {
   projectUuid: ''
@@ -153,6 +168,7 @@ Create a project and add a user to it as a Lead.
 ```
 
 ### <a name="16">kanban.state.update</a>
+Update a state name
 ```yaml
 {
   uuid: ''
@@ -160,6 +176,7 @@ Create a project and add a user to it as a Lead.
 }
 ```
 ### <a name="17">kanban.state.move</a>
+Modify state priority and placement
 ```yaml
 {
   uuid: ''
@@ -169,12 +186,14 @@ Create a project and add a user to it as a Lead.
 }
 ```
 ### <a name="18">kanban.state.delete</a>
+Delete state
 ```yaml
 {
   uuid: ''
 }
 ```
 ### <a name="19">kanban.state.tasks</a>
+Get all the task of a state
 ```yaml
 {
   uuid: ''
@@ -184,6 +203,7 @@ Create a project and add a user to it as a Lead.
 
 #### task_assignments
 ### <a name="20">kanban.task_assignment.create</a>
+Assign an user to a task through his email
 ```yaml
 {
   taskUuid: ''
@@ -191,6 +211,7 @@ Create a project and add a user to it as a Lead.
 }
 ```
 ### <a name="21">kanban.task_assignment.delete</a>
+Delete the assignement of an user to a task
 ```yaml
 {
   taskUuid: ''
@@ -200,6 +221,7 @@ Create a project and add a user to it as a Lead.
 
 #### tasks
 ### <a name="22">kanban.task.changes_points</a>
+Change priority of a task
 ```yaml
 {
   uuid: ''
@@ -208,6 +230,7 @@ Create a project and add a user to it as a Lead.
 ```
 
 ### <a name="23">kanban.task.comments</a>
+Comment a task
 ```yaml
 {
   TaskUuid: ''
@@ -215,6 +238,7 @@ Create a project and add a user to it as a Lead.
 ```
 
 ### <a name="24">kanban.task.create</a>
+Create a task
 ```yaml
 {
   ancestorUuid: ''
@@ -226,6 +250,7 @@ Create a project and add a user to it as a Lead.
 }
 
 ### <a name="25">kanban.task.move</a>
+Move a task of the kanban
 ```yaml
 {
   TaskUuid: ''
@@ -234,6 +259,7 @@ Create a project and add a user to it as a Lead.
 }
 
 ### <a name="26">kanban.task.update</a>
+Update a task of the kanban
 ```yaml
 {
   uuid: ''
@@ -245,10 +271,8 @@ Create a project and add a user to it as a Lead.
 ```
 
 #### users 
-- [kanban.user.create](#27)
-- [kanban.user.update](#28)
-
-### <a name="26">kanban.user.create</a>
+### <a name="27">kanban.user.create.reply</a>
+Answer the creation from chiepherd api
 ```yaml
 {
   email: 'some@email.fr'
@@ -257,7 +281,8 @@ Create a project and add a user to it as a Lead.
 }
 ```
 
-### <a name="26">kanban.user.update</a>
+### <a name="28">kanban.user.update.reply</a>
+Answer the update from chiepherd api
 ```yaml
 {
   email: 'some@email.fr'
