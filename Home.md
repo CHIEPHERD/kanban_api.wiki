@@ -10,13 +10,13 @@
 - [kanban.comment.update](#4)
 
 #### Project_assignments
-- [kanban.project_assignment.create.reply](#5)
-- [kanban.project_assignment.update.reply](#6)
-- [kanban.project_assignment.delete.reply](#7)
+- [chiepherd.project_assignment.create.reply](#5)
+- [chiepherd.project_assignment.update.reply](#6)
+- [chiepherd.project_assignment.delete.reply](#7)
 
 #### Projects
-- [kanban.project.create.reply](#8)
-- [kanban.project.update.reply](#9)
+- [chiepherd.project.create.reply](#8)
+- [chiepherd.project.update.reply](#9)
 - [kanban.project.states](#10)
 - [kanban.project.sprint](#11)
 
@@ -33,20 +33,20 @@
 - [kanban.state.tasks](#19)
 
 #### task_assignments
-- [kanban.task_assignment.create](#20)
-- [kanban.task_assignment.delete](#21)
+- [chiepherd.task_assignment.create.reply](#20)
+- [chiepherd.task_assignment.delete.reply](#21)
 
 #### tasks
 - [kanban.task.changes_points](#22)
 - [kanban.task.comments](#23)
-- [kanban.task.create.reply](#24)
-- [kanban.task.delete.reply](#29)
+- [chiepherd.task.create.reply](#24)
+- [chiepherd.task.delete.reply](#29)
 - [kanban.task.move](#25)
-- [kanban.task.update.reply](#26)
+- [chiepherd.task.update.reply](#26)
 
 #### users 
-- [kanban.users.create.reply](#27)
-- [kanban.users.update.reply](#28)
+- [chiepherd.users.create.reply](#27)
+- [chiepherd.users.update.reply](#28)
 
 ## Doc
 
@@ -82,7 +82,7 @@ Create a project and add a user to it as a Lead.
 }
 ```
 
-### <a name="5">kanban.project_assignment.create</a>
+### <a name="5">chiepherd.project_assignment.create.reply</a>
 Answer the assignement of an user on a project through the kanban
 ```yaml
 {
@@ -91,7 +91,7 @@ Answer the assignement of an user on a project through the kanban
 }
 ```
 
-### <a name="6">kanban.project_assignment.update</a>
+### <a name="6">chiepherd.project_assignment.update.reply</a>
 Answer the update of the user's assignement on a project through the kanban
 ```yaml
 {
@@ -100,14 +100,14 @@ Answer the update of the user's assignement on a project through the kanban
 }
 ```
 
-### <a name="7">kanban.project_assignment.delete.reply</a>
+### <a name="7">chiepherd.project_assignment.delete.reply</a>
 answer the deletion of the user's assignement on a project through the kanban
 ```yaml
 {
   uuid: ''
 }
 ```
-### <a name="8">kanban.project.create.reply</a>
+### <a name="8">chiepherd.project.create.reply</a>
 Answer the creation of a project and add a user as the Lead.
 ```yaml
 {
@@ -116,7 +116,7 @@ Answer the creation of a project and add a user as the Lead.
   label: 'project'
 }
 ```
-### <a name="9">kanban.project.update.reply</a>
+### <a name="9">chiepherd.project.update.reply</a>
 Update a project through the kanban
 ```yaml
 {
@@ -139,7 +139,7 @@ Get the sprints of the project
   projectUuid: ''
 }
 ```
-#### Sprints
+
 ### <a name="12">kanban.sprint.create</a>
 Create a new sprint with all these tasks
 ```yaml
@@ -155,8 +155,6 @@ Close a sprint
   uuid: ''
 }
 ```
-
-#### States
 
 ### <a name="15">kanban.state.create</a>
 Create a new state in the kanban
@@ -202,8 +200,7 @@ Get all the task of a state
 }
 ```
 
-#### task_assignments
-### <a name="20">kanban.task_assignment.create.reply</a>
+### <a name="20">chiepherd.task_assignment.create.reply</a>
 Answer the assign on an user to a task through his email
 ```yaml
 {
@@ -211,7 +208,7 @@ Answer the assign on an user to a task through his email
   email: 'some@email.fr'
 }
 ```
-### <a name="21">kanban.task_assignment.delete.reply</a>
+### <a name="21">chiepherd.task_assignment.delete.reply</a>
 Answer the delete of the user's assignement to a task
 ```yaml
 {
@@ -220,7 +217,6 @@ Answer the delete of the user's assignement to a task
 }
 ```
 
-#### tasks
 ### <a name="22">kanban.task.changes_points</a>
 Change priority of a task
 ```yaml
@@ -238,7 +234,7 @@ Comment a task
 }
 ```
 
-### <a name="24">kanban.task.create.reply</a>
+### <a name="24">chiepherd.task.create.reply</a>
 Create a task
 ```yaml
 {
@@ -258,8 +254,9 @@ Move a task of the kanban
   stateUuid: ''
   priority: [0-9]+
 }
+```
 
-### <a name="26">kanban.task.update.reply</a>
+### <a name="26">chiepherd.task.update.reply</a>
 Answer of pdate a task of the kanban
 ```yaml
 {
@@ -270,7 +267,7 @@ Answer of pdate a task of the kanban
   type: ''
 }
 ```
-### <a name="29">kanban.task.delete.reply</a>
+### <a name="29">chiepherd.task.delete.reply</a>
 Answer the delete of a task of the kanban
 ```yaml
 {
@@ -281,8 +278,8 @@ Answer the delete of a task of the kanban
   type: ''
 }
 ```
-#### users 
-### <a name="27">kanban.user.create.reply</a>
+
+### <a name="27">chiepherd.user.create.reply</a>
 Answer the creation from chiepherd api
 ```yaml
 {
@@ -292,7 +289,7 @@ Answer the creation from chiepherd api
 }
 ```
 
-### <a name="28">kanban.user.update.reply</a>
+### <a name="28">chiepherd.user.update.reply</a>
 Answer the update from chiepherd api
 ```yaml
 {
